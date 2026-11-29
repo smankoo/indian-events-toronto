@@ -10,7 +10,7 @@
     "event_url": "https://events.sulekha.com/getting-there-by-rohan-joshi-live-2026-in-toronto_event-in_toronto-on_401091",
     "posted": true,
     "posted_image_url": "https://iili.io/Ce7MzHx.png",
-    "story_days_posted": "5,4",
+    "story_days_posted": "5,4,3,2,1",
     "artists": [],
     "signals": {
       "max_followers": 0,
@@ -70,6 +70,26 @@
     "event_url": "https://events.sulekha.com/karunesh-talwar-live-in-toronto_event-in_toronto-on_401897",
     "posted": true,
     "posted_image_url": "https://iili.io/nzEYO2p.png",
+    "story_days_posted": "",
+    "artists": [],
+    "signals": {
+      "max_followers": 0,
+      "total_followers": 0,
+      "venue_class": "mid",
+      "event_format": "social"
+    }
+  },
+  {
+    "title": "A Concept Show By Madhur Virli",
+    "date": "2027-03-28T19:00:00-04:00",
+    "time": "7:00 PM",
+    "venue": "Isabel Bader Theatre",
+    "city": "Toronto",
+    "price": "CAD 35.00",
+    "price_val": 35.0,
+    "event_url": "https://events.sulekha.com/a-concept-show-by-madhur-virli-in-toronto_event-in_toronto-on_403062",
+    "posted": true,
+    "posted_image_url": "https://iili.io/oB1VUhX.png",
     "story_days_posted": "",
     "artists": [],
     "signals": {
